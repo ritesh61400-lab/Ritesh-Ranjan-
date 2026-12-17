@@ -1,0 +1,6 @@
+{
+  "name": "Dev Super Market",
+  "description": "Clean, modern mobile-first Indian grocery storefront with live search, category filters, promotional offers, and persistent cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
